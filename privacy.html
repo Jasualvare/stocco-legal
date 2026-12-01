@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stocco — Gizlilik Politikası &amp; KVKK Aydınlatma Metni</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">S</span>
+        <span>Stocco</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btn-tr" class="active" onclick="setLang('tr')">TR</button>
+        <button id="btn-en" onclick="setLang('en')">EN</button>
+      </div>
+    </header>
+
+    <a class="back-link" href="index.html">
+      <span data-lang="tr">← Yasal Merkeze Dön</span>
+      <span data-lang="en">← Back to Legal Center</span>
+    </a>
+
+    <section class="hero">
+      <div data-lang="tr">
+        <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+        <p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") ve uygulama mağazası gizlilik standartları doğrultusunda hazırlanmıştır.</p>
+        <span class="meta">Son Güncelleme: 2 Aralık 2026</span>
+      </div>
+      <div data-lang="en">
+        <h1>Privacy Policy &amp; KVKK Data Protection Notice</h1>
+        <p>Prepared in compliance with Turkish Law No. 6698 (KVKK) and Google Play / Apple App Store privacy standards.</p>
+        <span class="meta">Last Updated: December 2, 2026</span>
+      </div>
+    </section>
+
+    <div data-lang="tr">
+      <article class="card" id="kvkk">
+        <h2>1. Veri Sorumlusu ve İletişim</h2>
+        <p>6698 sayılı KVKK uyarınca kişisel verileriniz, Stocco mobil uygulaması geliştiricisi tarafından hukuka ve dürüstlük kurallarına uygun olarak işlenmektedir. Tüm gizlilik ve KVKK talepleriniz için iletişim adresi: <a href="mailto:support@stoccoapp.com">support@stoccoapp.com</a>.</p>
+      </article>
+
+      <article class="card">
+        <h2>2. İşlenen Kişisel Veriler</h2>
+        <ul>
+          <li><strong>Kimlik ve Hesap Bilgileri:</strong> Ad-soyad, e-posta adresi, Google hesap kimliği, profil fotoğrafı veya seçilen avatar emojisi.</li>
+          <li><strong>Ev ve Envanter Verileri:</strong> Oluşturduğunuz ev adı, ev üyeleri ve davetler, ürün kayıtları, son kullanma tarihleri, alışveriş listeleri, aile yemek oylamaları, tüketim/maliyet istatistikleri ve sadakat (giriş günü) verileri.</li>
+          <li><strong>Cihaz ve Bildirim Verileri:</strong> Anlık bildirim (FCM) cihaz belirteci, dil ve tema tercihleri.</li>
+          <li><strong>Yaklaşık Konum (IP Tabanlı):</strong> Güneş/Ay gökyüzü animasyonu ve dinamik gündüz/gece temasını bulunduğunuz bölgeye uyarlamak için yalnızca yaklaşık koordinat kullanılır. GPS takibi yapılmaz ve konum geçmişi sunucularımızda saklanmaz.</li>
+          <li><strong>Abonelik Durumu:</strong> Google Play / Apple App Store abonelik paketi ve bitiş tarihi. Kart veya banka bilgileriniz tarafımızca görülmez ve saklanmaz.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>3. Kamera, Barkod ve Fiş Tarama (OCR)</h2>
+        <p>Kamera izni yalnızca kullanıcı barkod, ürün veya fiş tarama ekranını açtığında kullanılır. Tarama ve metin okuma (OCR) işlemleri cihaz içinde <strong>Google ML Kit</strong> ile gerçekleştirilir; çektiğiniz fiş veya ürün fotoğrafları Stocco sunucularına yüklenmez.</p>
+      </article>
+
+      <article class="card">
+        <h2>4. İşleme Amaçları, Hukuki Sebepler ve Üçüncü Taraflar</h2>
+        <p>Kişisel verileriniz KVKK m. 5/2-(c), (ç) ve (f) kapsamında yalnızca uygulamanın temel işlevlerini sunmak (senkronizasyon, aile paylaşımı, SKT bildirimleri, abonelik doğrulama ve güvenlik) amacıyla işlenir. Kişisel verileriniz reklam amaçlı satılmaz veya reklam ağlarıyla paylaşılmaz.</p>
+        <ul>
+          <li><strong>Supabase:</strong> Kimlik doğrulama ve Satır Düzeyinde Güvenlik (RLS) korumalı bulut veritabanı.</li>
+          <li><strong>Firebase Cloud Messaging (FCM):</strong> Anlık bildirim iletimi.</li>
+          <li><strong>OpenFoodFacts:</strong> Barkod veya ürün adından açık kaynaklı ürün bilgisi sorgusu.</li>
+          <li><strong>ipwho.is &amp; sunrise-sunset.org:</strong> Yalnızca günlük gündoğumu/günbatımı saatlerinin hesaplanması.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>5. Veri Güvenliği, Saklama Süresi ve Hesap Silme</h2>
+        <p>Tüm ağ iletişimleri HTTPS/TLS ile şifrelenir. Veritabanı katmanında Satır Düzeyinde Güvenlik (RLS) ile yalnızca sizin ve davet ettiğiniz ev üyelerinin verilerinize erişmesi sağlanır.</p>
+        <p>Hesabınızı ve tüm ilişkili verilerinizi istediğiniz zaman uygulama içinden <strong>Hesap &gt; Hesabı Sil</strong> seçeneğiyle kalıcı olarak silebilirsiniz. Stocco 13 yaş altındaki çocuklara yönelik değildir.</p>
+      </article>
+
+      <article class="card">
+        <h2>6. KVKK Madde 11 Kapsamındaki Haklarınız</h2>
+        <p>KVKK m. 11 kapsamında; verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, işlenme amacını öğrenme, üçüncü kişileri bilme, düzeltilmesini veya silinmesini isteme ve zarara uğramanız hâlinde tazminat talep etme haklarına sahipsiniz. Başvurularınızı <a href="mailto:support@stoccoapp.com">support@stoccoapp.com</a> adresine iletebilirsiniz.</p>
+      </article>
+    </div>
+
+    <div data-lang="en">
+      <article class="card">
+        <h2>1. Data Controller &amp; Contact</h2>
+        <p>Your personal data is processed lawfully and transparently by the developer of the Stocco mobile application in compliance with Turkish Law No. 6698 (KVKK) and applicable privacy regulations. Contact: <a href="mailto:support@stoccoapp.com">support@stoccoapp.com</a>.</p>
+      </article>
+
+      <article class="card">
+        <h2>2. Data We Collect</h2>
+        <ul>
+          <li><strong>Account Information:</strong> Name, email address, Google sign-in identifier, profile image or chosen avatar emoji.</li>
+          <li><strong>Household &amp; Inventory Records:</strong> Home names, members and invitations, logged products, expiry dates, shopping lists, meal voting sessions, cost/waste analytics, and login streak count.</li>
+          <li><strong>Device &amp; Preferences:</strong> Push notification (FCM) token, language and theme settings.</li>
+          <li><strong>Approximate Location (IP-based):</strong> Used solely to retrieve local sunrise/sunset times for the dynamic theme and sky banner. We do not collect GPS coordinates or store location history.</li>
+          <li><strong>Subscription Metadata:</strong> Store subscription status and end date. Payment credentials are handled exclusively by Google Play or Apple.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>3. Camera &amp; On-Device OCR</h2>
+        <p>Camera access is used only when you actively open the barcode, object, or receipt scanner. Recognition runs on-device via Google ML Kit; camera images are never uploaded to Stocco servers.</p>
+      </article>
+
+      <article class="card">
+        <h2>4. Infrastructure &amp; Third-Party Services</h2>
+        <p>We never sell personal data or run ad-tracking SDKs. We rely on Supabase (auth &amp; RLS-protected database), Firebase Cloud Messaging (push notifications), OpenFoodFacts (public barcode lookups), and ipwho.is / sunrise-sunset.org (local sunrise/sunset calculation).</p>
+      </article>
+
+      <article class="card">
+        <h2>5. Security, Children's Privacy &amp; Account Deletion</h2>
+        <p>All traffic is encrypted over HTTPS/TLS and isolated via database Row Level Security (RLS). Stocco is not directed to children under 13. You may permanently delete your account and associated data anytime via <strong>Account &gt; Delete Account</strong> inside the app or by emailing <a href="mailto:support@stoccoapp.com">support@stoccoapp.com</a>.</p>
+      </article>
+    </div>
+
+    <footer>
+      © 2026 Stocco • <a href="index.html">Yasal Merkez</a> • <a href="disclaimer.html">Sorumluluk Reddi</a> • <a href="terms.html">Kullanım Koşulları</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      try { localStorage.setItem('stocco_legal_lang', lang); } catch (_) {}
+    }
+    (function init() {
+      const params = new URLSearchParams(window.location.search);
+      const saved = params.get('lang') || (function () { try { return localStorage.getItem('stocco_legal_lang'); } catch (_) { return null; } })();
+      if (saved === 'en') setLang('en');
+    })();
+  </script>
+</body>
+</html>

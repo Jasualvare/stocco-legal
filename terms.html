@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stocco — Kullanım Koşulları</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">S</span>
+        <span>Stocco</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btn-tr" class="active" onclick="setLang('tr')">TR</button>
+        <button id="btn-en" onclick="setLang('en')">EN</button>
+      </div>
+    </header>
+
+    <a class="back-link" href="index.html">
+      <span data-lang="tr">← Yasal Merkeze Dön</span>
+      <span data-lang="en">← Back to Legal Center</span>
+    </a>
+
+    <section class="hero">
+      <div data-lang="tr">
+        <h1>Kullanım Koşulları</h1>
+        <p>Ücretsiz ve Premium abonelik şartları, ortak ev kullanımı ve fikri mülkiyet hakları.</p>
+        <span class="meta">Son Güncelleme: 2 Aralık 2026</span>
+      </div>
+      <div data-lang="en">
+        <h1>Terms of Use</h1>
+        <p>Subscription billing rules, shared household etiquette, and intellectual property terms.</p>
+        <span class="meta">Last Updated: December 2, 2026</span>
+      </div>
+    </section>
+
+    <div data-lang="tr">
+      <article class="card">
+        <h2>1. Kabul ve Kapsam</h2>
+        <p>Stocco uygulamasını indirerek veya kullanarak işbu Kullanım Koşullarını, <a href="disclaimer.html">Gıda / İlaç Sorumluluk Reddini</a> ve <a href="privacy.html">Gizlilik Politikası &amp; KVKK Aydınlatma Metnini</a> kabul etmiş sayılırsınız.</p>
+      </article>
+
+      <article class="card">
+        <h2>2. Ücretsiz ve Premium Abonelik Koşulları</h2>
+        <ul>
+          <li>Stocco temel ev envanteri takibi için ücretsiz kullanım sunar.</li>
+          <li>Premium abonelik; genişletilmiş ev/ürün limitleri, aile paylaşımı, fiş tarama (OCR) ve gelişmiş analiz özelliklerini açar.</li>
+          <li>Tüm ödemeler yalnızca Google Play veya Apple App Store hesabınız üzerinden alınır.</li>
+          <li>Abonelikler, dönem bitiminden en az 24 saat önce mağaza hesap ayarlarından iptal edilmedikçe otomatik yenilenir. İptal ve iade talepleri ilgili mağaza kurallarına tabidir.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>3. Ortak Ev Kullanımı</h2>
+        <p>Ev davet kodunuzu yalnızca güvendiğiniz kişilerle paylaşın. Daveti kabul eden üyeler, verilen yetki düzeyine göre ev envanterini görüntüleyebilir ve düzenleyebilir.</p>
+      </article>
+
+      <article class="card">
+        <h2>4. Fikri Mülkiyet Hakları</h2>
+        <p>Stocco adı, logosu, özgün arayüz tasarımları, animasyonları ve kaynak kodları 5846 sayılı FSEK ve 6769 sayılı SMK kapsamında korunmaktadır; izinsiz kopyalanamaz veya ticari amaçla çoğaltılamaz.</p>
+      </article>
+
+      <article class="card">
+        <h2>5. İletişim</h2>
+        <p>Sorularınız ve yasal bildirimleriniz için: <a href="mailto:support@stoccoapp.com">support@stoccoapp.com</a>.</p>
+      </article>
+    </div>
+
+    <div data-lang="en">
+      <article class="card">
+        <h2>1. Acceptance</h2>
+        <p>By downloading or using Stocco, you agree to these Terms of Use, our <a href="disclaimer.html">Food &amp; Medicine Disclaimer</a>, and our <a href="privacy.html">Privacy Policy</a>.</p>
+      </article>
+
+      <article class="card">
+        <h2>2. Free Tier &amp; Premium Subscriptions</h2>
+        <ul>
+          <li>Stocco offers free core inventory tracking.</li>
+          <li>Premium unlocks expanded home/product limits, family sharing, receipt OCR scanning, and full analytics.</li>
+          <li>Payments are processed strictly via Google Play or Apple App Store.</li>
+          <li>Subscriptions auto-renew unless cancelled at least 24 hours before the current period ends in your store settings.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>3. Shared Households</h2>
+        <p>Only share home invite codes with trusted individuals. Members may view or modify shared household records based on their assigned role.</p>
+      </article>
+
+      <article class="card">
+        <h2>4. Intellectual Property</h2>
+        <p>The Stocco brand, logo, custom UI designs, animations, and source code are protected by copyright and trademark laws and may not be copied or reverse-engineered without permission.</p>
+      </article>
+
+      <article class="card">
+        <h2>5. Contact</h2>
+        <p>For inquiries or legal notices: <a href="mailto:support@stoccoapp.com">support@stoccoapp.com</a>.</p>
+      </article>
+    </div>
+
+    <footer>
+      © 2026 Stocco • <a href="index.html">Yasal Merkez</a> • <a href="privacy.html">Gizlilik &amp; KVKK</a> • <a href="disclaimer.html">Sorumluluk Reddi</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      try { localStorage.setItem('stocco_legal_lang', lang); } catch (_) {}
+    }
+    (function init() {
+      const params = new URLSearchParams(window.location.search);
+      const saved = params.get('lang') || (function () { try { return localStorage.getItem('stocco_legal_lang'); } catch (_) { return null; } })();
+      if (saved === 'en') setLang('en');
+    })();
+  </script>
+</body>
+</html>

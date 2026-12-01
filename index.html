@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stocco — Yasal Bilgiler, KVKK ve Gizlilik</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">S</span>
+        <span>Stocco</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btn-tr" class="active" onclick="setLang('tr')">TR</button>
+        <button id="btn-en" onclick="setLang('en')">EN</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div data-lang="tr">
+        <h1>Stocco Yasal Merkezi</h1>
+        <p>Gıda / İlaç Sorumluluk Reddi, 6698 sayılı KVKK Aydınlatma Metni, Gizlilik Politikası ve Kullanım Koşulları.</p>
+        <span class="meta">Sürüm 1.0.0 • Son Güncelleme: 2 Aralık 2026</span>
+      </div>
+      <div data-lang="en">
+        <h1>Stocco Legal Center</h1>
+        <p>Food &amp; Medicine Disclaimer, KVKK Data Protection Notice, Privacy Policy, and Terms of Use.</p>
+        <span class="meta">Version 1.0.0 • Last Updated: December 2, 2026</span>
+      </div>
+    </section>
+
+    <div class="alert">
+      <div data-lang="tr">
+        <strong>Önemli Gıda ve İlaç Güvenliği Uyarısı</strong>
+        <p>Stocco yalnızca kişisel hatırlatma ve ev envanteri takip yardımcısıdır. Gıda ve ilaç tüketiminde ambalaj üzerindeki resmi son kullanma tarihi (SKT) ve doktor/eczacı tavsiyesi esastır.</p>
+      </div>
+      <div data-lang="en">
+        <strong>Important Food &amp; Medicine Safety Notice</strong>
+        <p>Stocco is an organizational reminder tool only. Always rely on the official expiration date printed on original packaging and professional medical advice for medications.</p>
+      </div>
+    </div>
+
+    <div class="grid">
+      <a class="nav-card" href="disclaimer.html">
+        <div data-lang="tr">
+          <h3>Gıda / İlaç Sorumluluk Reddi</h3>
+          <p>SKT takibi, barkod/fiş OCR doğruluğu, yemek önerileri ve tüketim güvenliği kuralları.</p>
+        </div>
+        <div data-lang="en">
+          <h3>Food &amp; Medicine Disclaimer</h3>
+          <p>Expiry tracking limits, barcode/OCR accuracy, allergen notice, and safety rules.</p>
+        </div>
+      </a>
+
+      <a class="nav-card" href="privacy.html">
+        <div data-lang="tr">
+          <h3>Gizlilik Politikası &amp; KVKK</h3>
+          <p>6698 sayılı KVKK aydınlatma metni, işlenen veriler, kamera/bildirim izinleri ve haklarınız.</p>
+        </div>
+        <div data-lang="en">
+          <h3>Privacy Policy &amp; KVKK</h3>
+          <p>Data collection practices, permissions, on-device OCR, security, and KVKK rights.</p>
+        </div>
+      </a>
+
+      <a class="nav-card" href="terms.html">
+        <div data-lang="tr">
+          <h3>Kullanım Koşulları</h3>
+          <p>Ücretsiz ve Premium abonelik şartları, ortak ev kullanımı ve fikri mülkiyet hakları.</p>
+        </div>
+        <div data-lang="en">
+          <h3>Terms of Use</h3>
+          <p>Free vs. Premium subscription terms, shared household rules, and intellectual property.</p>
+        </div>
+      </a>
+    </div>
+
+    <section class="card" id="delete-account">
+      <div data-lang="tr">
+        <h2>Hesap ve Veri Silme</h2>
+        <p>Stocco hesabınızı ve ilişkili tüm kişisel verilerinizi istediğiniz zaman uygulama içinden <strong>Hesap &gt; Hesabı Sil</strong> adımıyla anında ve kalıcı olarak silebilirsiniz.</p>
+        <p>Uygulamaya erişemiyorsanız kayıtlı e-posta adresinizden <a href="mailto:support@stoccoapp.com">support@stoccoapp.com</a> adresine hesap silme talebi gönderebilirsiniz.</p>
+      </div>
+      <div data-lang="en">
+        <h2>Account &amp; Data Deletion</h2>
+        <p>You can permanently delete your Stocco account and associated personal data anytime inside the app via <strong>Account &gt; Delete Account</strong>.</p>
+        <p>If you cannot access the app, email <a href="mailto:support@stoccoapp.com">support@stoccoapp.com</a> from your registered address to request deletion.</p>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Stocco • <a href="mailto:support@stoccoapp.com">support@stoccoapp.com</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      try { localStorage.setItem('stocco_legal_lang', lang); } catch (_) {}
+    }
+    (function init() {
+      const params = new URLSearchParams(window.location.search);
+      const saved = params.get('lang') || (function () { try { return localStorage.getItem('stocco_legal_lang'); } catch (_) { return null; } })();
+      if (saved === 'en') setLang('en');
+    })();
+  </script>
+</body>
+</html>
