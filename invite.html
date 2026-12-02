@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stocco — Ev Daveti</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(160deg, #ecfdf5 0%, #f8fafc 100%);
+      color: #1f2937;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 28px 24px;
+      box-shadow: 0 20px 45px rgba(16, 185, 129, 0.12);
+      border: 1px solid #d1fae5;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #d1fae5;
+      color: #047857;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 22px; color: #065f46; margin-bottom: 10px; }
+    p { font-size: 14px; color: #4b5563; line-height: 1.55; margin-bottom: 18px; }
+    .code-box {
+      background: #f0fdf4;
+      border: 1.5px dashed #10b981;
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 18px;
+    }
+    .code-label { font-size: 11px; color: #6b7280; margin-bottom: 4px; }
+    .code-value {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      color: #059669;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .btn-primary {
+      display: block;
+      width: 100%;
+      background: #10b981;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+      padding: 15px 18px;
+      border-radius: 14px;
+      border: none;
+      cursor: pointer;
+      margin-bottom: 10px;
+    }
+    .btn-secondary {
+      display: block;
+      width: 100%;
+      background: #f3f4f6;
+      color: #374151;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+    }
+    .note {
+      margin-top: 16px;
+      font-size: 12px;
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">Stocco Ev Daveti</div>
+    <h1>Bir Eve Davet Edildiniz!</h1>
+    <p>Aşağıdaki butona dokunarak Stocco uygulamasında eve katılma karar ekranını açabilirsiniz.</p>
+
+    <div class="code-box" id="codeSection" style="display:none;">
+      <div class="code-label">Tek Kullanımlık Davet Kodu (10 dakika geçerli)</div>
+      <div class="code-value" id="inviteCodeText">----</div>
+    </div>
+
+    <a id="openAppBtn" class="btn-primary" href="stocco://invite">Stocco Uygulamasında Aç</a>
+    <button id="copyBtn" class="btn-secondary" type="button" style="display:none;">Kodu Kopyala</button>
+
+    <div class="note" id="statusNote">
+      Uygulama otomatik açılmazsa yukarıdaki butona dokunun veya kodu kopyalayıp Stocco → Hesabım → Kodu Gir ve Katıl ekranına yapıştırın.
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var raw = (params.get('code') || '').toUpperCase().replace(/[^A-Z0-9-]/g, '');
+      var openBtn = document.getElementById('openAppBtn');
+      var copyBtn = document.getElementById('copyBtn');
+      var codeSection = document.getElementById('codeSection');
+      var codeText = document.getElementById('inviteCodeText');
+      var statusNote = document.getElementById('statusNote');
+
+      if (!raw) {
+        statusNote.textContent = 'Geçerli bir davet kodu bulunamadı. Lütfen yeni bir davet bağlantısı isteyin.';
+        return;
+      }
+
+      codeSection.style.display = 'block';
+      copyBtn.style.display = 'block';
+      codeText.textContent = raw;
+
+      var customSchemeUrl = 'stocco://invite?code=' + encodeURIComponent(raw);
+      var isAndroid = /Android/i.test(navigator.userAgent || '');
+      var intentUrl =
+        'intent://invite?code=' +
+        encodeURIComponent(raw) +
+        '#Intent;scheme=stocco;package=com.example.stocco_app;end';
+
+      openBtn.href = isAndroid ? intentUrl : customSchemeUrl;
+
+      copyBtn.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(raw).then(function () {
+            copyBtn.textContent = 'Kod Kopyalandı ✓';
+            setTimeout(function () { copyBtn.textContent = 'Kodu Kopyala'; }, 2000);
+          });
+        }
+      });
+
+      // Sayfa açılır açılmaz Stocco uygulamasını tetikle
+      setTimeout(function () {
+        window.location.href = customSchemeUrl;
+      }, 250);
+    })();
+  </script>
+</body>
+</html>
