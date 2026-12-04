@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'self'; form-action 'none';" />
+  <title>Stocco — Hesap ve Veri Silme / Account Deletion</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">S</span>
+        <span>Stocco</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btn-tr" class="active" onclick="setLang('tr')">TR</button>
+        <button id="btn-en" onclick="setLang('en')">EN</button>
+      </div>
+    </header>
+
+    <a class="back-link" href="index.html">
+      <span data-lang="tr">← Yasal Merkeze Dön</span>
+      <span data-lang="en">← Back to Legal Center</span>
+    </a>
+
+    <section class="hero">
+      <div data-lang="tr">
+        <h1>Hesap ve Kişisel Veri Silme</h1>
+        <p>Stocco hesabınızı ve verilerinizi kalıcı olarak silmek veya dışa aktarmak için adım adım kılavuz.</p>
+        <span class="meta">KVKK m. 11 • GDPR m. 17 &amp; 20 • Google Play / App Store Uyumlu</span>
+      </div>
+      <div data-lang="en">
+        <h1>Account &amp; Personal Data Deletion</h1>
+        <p>Step-by-step instructions to permanently delete your Stocco account or export your data.</p>
+        <span class="meta">GDPR Art. 17 &amp; 20 • KVKK Art. 11 • Google Play / App Store Compliant</span>
+      </div>
+    </section>
+
+    <div data-lang="tr">
+      <article class="card">
+        <h2>1. Uygulama İçinden Anında Silme (Önerilen)</h2>
+        <ol>
+          <li>Stocco uygulamasını açın ve hesabınıza giriş yapın.</li>
+          <li>Sol menüden <strong>Hesabım</strong> ekranına gidin.</li>
+          <li>İsterseniz önce <strong>Verilerimi Dışa Aktar (JSON)</strong> butonuna dokunarak verilerinizin bir kopyasını indirin.</li>
+          <li>Sayfanın altındaki <strong>Hesabı Sil</strong> butonuna dokunun ve onaylayın.</li>
+        </ol>
+      </article>
+
+      <article class="card">
+        <h2>2. Hangi Veriler Silinir, Hangileri Anonimleştirilir?</h2>
+        <ul>
+          <li><strong>Kalıcı Olarak Silinenler (Anında):</strong> Kimlik doğrulama kaydınız, profil bilgileriniz (ad, e-posta, kullanıcı adı, telefon), yüklediğiniz profil fotoğrafları (Storage), tek başınıza sahip olduğunuz evler ve içlerindeki tüm ürün/liste/fiyat kayıtları, davetleriniz ve hata bildirimleriniz.</li>
+          <li><strong>Ortak Evlerde Anonimleştirilenler:</strong> Başka üyelerin yaşamaya devam ettiği ortak bir evin sahibiyseniz, ev sahipliği kıdemli diğer üyeye devredilir; ortak evdeki geçmiş tüketim hareketlerinde adınız <em>"Silinmiş Kullanıcı"</em> olarak anonimleştirilir.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>3. Uygulamaya Erişemiyorsanız Web/E-posta Talebi</h2>
+        <p>Uygulamaya giriş yapamıyorsanız kayıtlı e-posta adresinizden <strong>"Hesap Silme Talebi"</strong> konusuyla <a href="mailto:support@stoccoapp.com?subject=Stocco%20Hesap%20Silme%20Talebi">support@stoccoapp.com</a> adresine e-posta gönderin. Kimlik doğrulamanın ardından talebiniz en geç 7 iş günü (yasal üst sınır 30 gün) içinde tamamlanır.</p>
+      </article>
+    </div>
+
+    <div data-lang="en">
+      <article class="card">
+        <h2>1. Instant In-App Deletion (Recommended)</h2>
+        <ol>
+          <li>Open the Stocco app and sign in to your account.</li>
+          <li>Navigate to the <strong>Account</strong> tab from the side menu.</li>
+          <li>Optionally tap <strong>Export My Data (JSON)</strong> first to download a copy of your data.</li>
+          <li>Scroll to the bottom, tap <strong>Delete Account</strong>, and confirm.</li>
+        </ol>
+      </article>
+
+      <article class="card">
+        <h2>2. What Is Deleted vs. Anonymized?</h2>
+        <ul>
+          <li><strong>Permanently Deleted Immediately:</strong> Authentication credentials, user profile (name, email, username, phone), uploaded avatar photos in cloud storage, solo-owned homes and all their products/lists/price history, invitations, and bug reports.</li>
+          <li><strong>Anonymized in Shared Homes:</strong> If you own a multi-member home, ownership transfers automatically to the next eligible member and your name in shared activity logs is anonymized to <em>"Deleted User"</em>.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>3. Request Deletion Without App Access</h2>
+        <p>If you cannot sign in to the app, email <a href="mailto:support@stoccoapp.com?subject=Stocco%20Account%20Deletion%20Request">support@stoccoapp.com</a> from your registered email address with the subject <strong>"Account Deletion Request"</strong>. After verifying ownership, deletion is completed within 7 business days (max 30 days).</p>
+      </article>
+    </div>
+
+    <footer>
+      © 2026 Stocco • <a href="index.html">Yasal Merkez</a> • <a href="privacy.html">Gizlilik &amp; KVKK</a> • <a href="terms.html">Kullanım Koşulları</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      try { localStorage.setItem('stocco_legal_lang', lang); } catch (_) {}
+    }
+    (function init() {
+      const params = new URLSearchParams(window.location.search);
+      const saved = params.get('lang') || (function () { try { return localStorage.getItem('stocco_legal_lang'); } catch (_) { return null; } })();
+      if (saved === 'en') setLang('en');
+    })();
+  </script>
+</body>
+</html>

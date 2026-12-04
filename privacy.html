@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Stocco — Gizlilik Politikası &amp; KVKK Aydınlatma Metni</title>
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'self'; form-action 'none';" />
+  <title>Stocco — Gizlilik Politikası, KVKK &amp; GDPR</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -26,97 +28,124 @@
 
     <section class="hero">
       <div data-lang="tr">
-        <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-        <p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") ve uygulama mağazası gizlilik standartları doğrultusunda hazırlanmıştır.</p>
-        <span class="meta">Son Güncelleme: 2 Aralık 2026</span>
+        <h1>Gizlilik Politikası, KVKK ve GDPR Aydınlatma Metni</h1>
+        <p>6698 sayılı KVKK, Avrupa Birliği GDPR (2016/679) ve Google Play / Apple App Store gizlilik standartları doğrultusunda hazırlanmıştır.</p>
+        <span class="meta">Sürüm: 2026-12-03 • Son Güncelleme: 3 Aralık 2026</span>
       </div>
       <div data-lang="en">
-        <h1>Privacy Policy &amp; KVKK Data Protection Notice</h1>
-        <p>Prepared in compliance with Turkish Law No. 6698 (KVKK) and Google Play / Apple App Store privacy standards.</p>
-        <span class="meta">Last Updated: December 2, 2026</span>
+        <h1>Privacy Policy, KVKK &amp; GDPR Notice</h1>
+        <p>Prepared in compliance with Turkish Law No. 6698 (KVKK), EU GDPR (2016/679), and Google Play / Apple App Store privacy standards.</p>
+        <span class="meta">Version: 2026-12-03 • Last Updated: December 3, 2026</span>
       </div>
     </section>
 
     <div data-lang="tr">
       <article class="card" id="kvkk">
         <h2>1. Veri Sorumlusu ve İletişim</h2>
-        <p>6698 sayılı KVKK uyarınca kişisel verileriniz, Stocco mobil uygulaması geliştiricisi tarafından hukuka ve dürüstlük kurallarına uygun olarak işlenmektedir. Tüm gizlilik ve KVKK talepleriniz için iletişim adresi: <a href="mailto:support@stoccoapp.com">support@stoccoapp.com</a>.</p>
+        <p>6698 sayılı KVKK ve GDPR uyarınca kişisel verileriniz, Stocco mobil uygulaması geliştiricisi tarafından hukuka ve dürüstlük kurallarına uygun olarak işlenmektedir. Tüm gizlilik, KVKK ve GDPR talepleriniz için iletişim: <a href="mailto:support@stoccoapp.com">support@stoccoapp.com</a>.</p>
       </article>
 
       <article class="card">
-        <h2>2. İşlenen Kişisel Veriler</h2>
+        <h2>2. İşlenen Kişisel Veriler ve İzinler</h2>
         <ul>
-          <li><strong>Kimlik ve Hesap Bilgileri:</strong> Ad-soyad, e-posta adresi, Google hesap kimliği, profil fotoğrafı veya seçilen avatar emojisi.</li>
-          <li><strong>Ev ve Envanter Verileri:</strong> Oluşturduğunuz ev adı, ev üyeleri ve davetler, ürün kayıtları, son kullanma tarihleri, alışveriş listeleri, aile yemek oylamaları, tüketim/maliyet istatistikleri ve sadakat (giriş günü) verileri.</li>
-          <li><strong>Cihaz ve Bildirim Verileri:</strong> Anlık bildirim (FCM) cihaz belirteci, dil ve tema tercihleri.</li>
-          <li><strong>Yaklaşık Konum (IP Tabanlı):</strong> Güneş/Ay gökyüzü animasyonu ve dinamik gündüz/gece temasını bulunduğunuz bölgeye uyarlamak için yalnızca yaklaşık koordinat kullanılır. GPS takibi yapılmaz ve konum geçmişi sunucularımızda saklanmaz.</li>
-          <li><strong>Abonelik Durumu:</strong> Google Play / Apple App Store abonelik paketi ve bitiş tarihi. Kart veya banka bilgileriniz tarafımızca görülmez ve saklanmaz.</li>
+          <li><strong>Kimlik ve Hesap Bilgileri:</strong> Ad-soyad, e-posta adresi, kullanıcı adı, telefon numarası, Google hesap kimliği, profil fotoğrafı (veya seçilen avatar emojisi) ve sözleşme onay tarihi/sürümü.</li>
+          <li><strong>Ev ve Envanter Verileri:</strong> Oluşturduğunuz ev adı, ev üyeleri ve davetler, ürün kayıtları, son kullanma tarihleri, fiyat geçmişi, alışveriş listeleri, aile yemek oylamaları, ilaç doz hatırlatıcı tercihleri (cihaz içi), tüketim/tasarruf istatistikleri ve giriş günü serisi.</li>
+          <li><strong>Cihaz, Bildirim ve Hata Teşhis Verileri:</strong> Anlık bildirim (FCM) cihaz belirteci, dil ve tema tercihleri, uygulama bütünlük doğrulaması (Firebase App Check) ve yalnızca uygulama çöktüğünde kişisel verilerden arındırılmış teknik çökme raporu (Firebase Crashlytics).</li>
+          <li><strong>Kamera, Fiş (OCR) ve Mikrofon (Sesle Ekleme):</strong> Kamera yalnızca barkod/ürün/fiş tarama ekranında cihaz içi <strong>Google ML Kit</strong> ile çalışır; fotoğraflar sunucularımıza yüklenmez. Mikrofon izni yalnızca siz sesle ekleme butonuna dokunduğunuzda cihazın işletim sistemi konuşma tanıma servisiyle metne çevrilir; ses kaydı sunucularımızda saklanmaz.</li>
+          <li><strong>Yaklaşık Konum (IP Tabanlı):</strong> Dinamik gündüz/gece gökyüzü teması için yalnızca yaklaşık gündoğumu/günbatımı saatleri hesaplanır. GPS takibi yapılmaz, konum geçmişi saklanmaz.</li>
+          <li><strong>Abonelik Durumu:</strong> Mağaza abonelik paketi ve bitiş tarihi. Kart veya banka bilgileriniz tarafımızca görülmez ve saklanmaz.</li>
         </ul>
       </article>
 
       <article class="card">
-        <h2>3. Kamera, Barkod ve Fiş Tarama (OCR)</h2>
-        <p>Kamera izni yalnızca kullanıcı barkod, ürün veya fiş tarama ekranını açtığında kullanılır. Tarama ve metin okuma (OCR) işlemleri cihaz içinde <strong>Google ML Kit</strong> ile gerçekleştirilir; çektiğiniz fiş veya ürün fotoğrafları Stocco sunucularına yüklenmez.</p>
-      </article>
-
-      <article class="card">
-        <h2>4. İşleme Amaçları, Hukuki Sebepler ve Üçüncü Taraflar</h2>
-        <p>Kişisel verileriniz KVKK m. 5/2-(c), (ç) ve (f) kapsamında yalnızca uygulamanın temel işlevlerini sunmak (senkronizasyon, aile paylaşımı, SKT bildirimleri, abonelik doğrulama ve güvenlik) amacıyla işlenir. Kişisel verileriniz reklam amaçlı satılmaz veya reklam ağlarıyla paylaşılmaz.</p>
+        <h2>3. Hukuki Sebepler (KVKK m. 5 &amp; GDPR m. 6) ve Yurt Dışı Aktarım</h2>
+        <p>Verileriniz; sözleşmenin kurulması ve ifası (KVKK m. 5/2-c, GDPR m. 6/1-b), hukuki yükümlülüklerin yerine getirilmesi (KVKK m. 5/2-ç, GDPR m. 6/1-c) ve uygulama güvenliği/hata giderimi meşru menfaati (KVKK m. 5/2-f, GDPR m. 6/1-f) kapsamında işlenir. Reklam takipçisi kullanılmaz ve kişisel verileriniz satılmaz.</p>
+        <p>Bulut altyapı sağlayıcılarımız yurt dışında barındırıldığından veri aktarımı standart sözleşme hükümleri (SCC) ve şifreli aktarım güvenceleriyle yürütülür:</p>
         <ul>
-          <li><strong>Supabase:</strong> Kimlik doğrulama ve Satır Düzeyinde Güvenlik (RLS) korumalı bulut veritabanı.</li>
-          <li><strong>Firebase Cloud Messaging (FCM):</strong> Anlık bildirim iletimi.</li>
-          <li><strong>OpenFoodFacts:</strong> Barkod veya ürün adından açık kaynaklı ürün bilgisi sorgusu.</li>
-          <li><strong>ipwho.is &amp; sunrise-sunset.org:</strong> Yalnızca günlük gündoğumu/günbatımı saatlerinin hesaplanması.</li>
+          <li><strong>Supabase:</strong> Kimlik doğrulama, Satır Düzeyinde Güvenlik (RLS) korumalı PostgreSQL veritabanı ve avatar depolama.</li>
+          <li><strong>Google / Firebase (Sign-In, FCM, Crashlytics, App Check):</strong> Google ile giriş, anlık bildirim iletimi, PII'dan arındırılmış çökme teşhisi ve sahte istemci koruması.</li>
+          <li><strong>Resend:</strong> Yalnızca kullanıcı tarafından tetiklenen tek kullanımlık ev davet e-postalarının iletimi.</li>
+          <li><strong>OpenFoodFacts:</strong> Yalnızca taranan barkod/ürün adı ile açık ürün bilgisi sorgusu.</li>
+          <li><strong>ipwho.is, sunrise-sunset.org ve Döviz Kuru API (Frankfurter/ExchangeRate):</strong> Gündoğumu/günbatımı ve güncel kur dönüşümü (kişisel hesap bilgisi iletilmez).</li>
         </ul>
       </article>
 
       <article class="card">
-        <h2>5. Veri Güvenliği, Saklama Süresi ve Hesap Silme</h2>
-        <p>Tüm ağ iletişimleri HTTPS/TLS ile şifrelenir. Veritabanı katmanında Satır Düzeyinde Güvenlik (RLS) ile yalnızca sizin ve davet ettiğiniz ev üyelerinin verilerinize erişmesi sağlanır.</p>
-        <p>Hesabınızı ve tüm ilişkili verilerinizi istediğiniz zaman uygulama içinden <strong>Hesap &gt; Hesabı Sil</strong> seçeneğiyle kalıcı olarak silebilirsiniz. Stocco 13 yaş altındaki çocuklara yönelik değildir.</p>
+        <h2>4. Veri Saklama Süreleri (Data Retention)</h2>
+        <ul>
+          <li><strong>Hesap ve Envanter Verileri:</strong> Hesabınız aktif olduğu sürece saklanır; hesap silindiğinde anında kalıcı olarak silinir.</li>
+          <li><strong>Tek Kullanımlık Davet Kodları ve Hız Sınırı Kayıtları:</strong> Süresi dolduktan en geç 24 saat içinde (kullanılmış davetler 7 gün içinde) temizlenir.</li>
+          <li><strong>Hata Bildirimleri:</strong> En fazla 12 ay saklanır; hesabınızı sildiğinizde derhal silinir.</li>
+          <li><strong>Ortak Ev Geçmişi:</strong> Başka üyelerin bulunduğu ortak bir evden hesap silindiğinde, evdeki ürün tüketim istatistiklerindeki kimliğiniz <em>"Silinmiş Kullanıcı"</em> olarak anonimleştirilir.</li>
+        </ul>
       </article>
 
       <article class="card">
-        <h2>6. KVKK Madde 11 Kapsamındaki Haklarınız</h2>
-        <p>KVKK m. 11 kapsamında; verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, işlenme amacını öğrenme, üçüncü kişileri bilme, düzeltilmesini veya silinmesini isteme ve zarara uğramanız hâlinde tazminat talep etme haklarına sahipsiniz. Başvurularınızı <a href="mailto:support@stoccoapp.com">support@stoccoapp.com</a> adresine iletebilirsiniz.</p>
+        <h2>5. Veri Güvenliği, İhlal Bildirimi ve Hesap Silme</h2>
+        <p>Tüm iletişim HTTPS/TLS ile, veritabanı depolaması ise AES-256 ile şifrelenir. Veritabanında her tabloda Satır Düzeyinde Güvenlik (RLS) uygulanır. Olası bir kişisel veri ihlalinde KVKK ve GDPR m. 33–34 uyarınca <strong>72 saat içinde</strong> yetkili otoriteye ve etkilenen kullanıcılara bildirim yapılır.</p>
+        <p>Verilerinizi istediğiniz zaman uygulama içinden <strong>Hesap &gt; Verilerimi Dışa Aktar (JSON)</strong> ile indirebilir veya <strong>Hesap &gt; Hesabı Sil</strong> adımıyla kalıcı olarak silebilirsiniz. Detaylı silme kılavuzu: <a href="delete-account.html">Hesap ve Veri Silme Sayfası</a>.</p>
+      </article>
+
+      <article class="card">
+        <h2>6. KVKK m. 11 ve GDPR m. 15–22 Haklarınız &amp; Çocukların Gizliliği</h2>
+        <p>Verilerinize erişme, düzeltme, silme, işlemeyi kısıtlama, itiraz etme ve veri taşınabilirliği (JSON dışa aktarma) haklarına sahipsiniz. Stocco 13 yaş (AB'de geçerli yerel yaş sınırı 16) altındaki çocuklara yönelik değildir. Talepleriniz için: <a href="mailto:support@stoccoapp.com">support@stoccoapp.com</a>.</p>
       </article>
     </div>
 
     <div data-lang="en">
       <article class="card">
         <h2>1. Data Controller &amp; Contact</h2>
-        <p>Your personal data is processed lawfully and transparently by the developer of the Stocco mobile application in compliance with Turkish Law No. 6698 (KVKK) and applicable privacy regulations. Contact: <a href="mailto:support@stoccoapp.com">support@stoccoapp.com</a>.</p>
+        <p>Your personal data is processed lawfully and transparently by the developer of the Stocco mobile application in compliance with Turkish Law No. 6698 (KVKK), EU GDPR (2016/679), and app store privacy standards. Contact: <a href="mailto:support@stoccoapp.com">support@stoccoapp.com</a>.</p>
       </article>
 
       <article class="card">
-        <h2>2. Data We Collect</h2>
+        <h2>2. Data We Collect &amp; Device Permissions</h2>
         <ul>
-          <li><strong>Account Information:</strong> Name, email address, Google sign-in identifier, profile image or chosen avatar emoji.</li>
-          <li><strong>Household &amp; Inventory Records:</strong> Home names, members and invitations, logged products, expiry dates, shopping lists, meal voting sessions, cost/waste analytics, and login streak count.</li>
-          <li><strong>Device &amp; Preferences:</strong> Push notification (FCM) token, language and theme settings.</li>
-          <li><strong>Approximate Location (IP-based):</strong> Used solely to retrieve local sunrise/sunset times for the dynamic theme and sky banner. We do not collect GPS coordinates or store location history.</li>
-          <li><strong>Subscription Metadata:</strong> Store subscription status and end date. Payment credentials are handled exclusively by Google Play or Apple.</li>
+          <li><strong>Account Information:</strong> Name, email address, username, phone number, Google sign-in identifier, profile photo or avatar emoji, and terms acceptance timestamp/version.</li>
+          <li><strong>Household &amp; Inventory Records:</strong> Home names, members and invitations, products, expiry dates, price history, shopping lists, meal votes, on-device medicine dose reminders, consumption/savings analytics, and login streak.</li>
+          <li><strong>Device, Push &amp; Crash Diagnostics:</strong> Push notification (FCM) token, language/theme settings, app attestation (Firebase App Check), and PII-scrubbed crash stack traces (Firebase Crashlytics).</li>
+          <li><strong>Camera, On-Device OCR &amp; Microphone (Voice Entry):</strong> Camera runs strictly on-device via Google ML Kit; photos are never uploaded to our servers. Microphone access is used only when you tap Voice Add via OS speech recognition; audio is never stored on our servers.</li>
+          <li><strong>Approximate Location (IP-based):</strong> Used solely for local sunrise/sunset sky animation. No GPS tracking and no location history stored.</li>
+          <li><strong>Subscription Metadata:</strong> Store subscription status and expiration date. Payment card details are handled exclusively by Google Play or Apple.</li>
         </ul>
       </article>
 
       <article class="card">
-        <h2>3. Camera &amp; On-Device OCR</h2>
-        <p>Camera access is used only when you actively open the barcode, object, or receipt scanner. Recognition runs on-device via Google ML Kit; camera images are never uploaded to Stocco servers.</p>
+        <h2>3. Lawful Basis (GDPR Art. 6 / KVKK Art. 5) &amp; Sub-Processors</h2>
+        <p>We process data strictly for contract performance (GDPR Art. 6(1)(b)), legal compliance (Art. 6(1)(c)), and legitimate interest in security/reliability (Art. 6(1)(f)). We never sell user data or run ad-tracking SDKs. International transfers rely on Standard Contractual Clauses (SCCs) and encrypted transport:</p>
+        <ul>
+          <li><strong>Supabase:</strong> Authentication, RLS-protected PostgreSQL database, and avatar storage.</li>
+          <li><strong>Google / Firebase (Sign-In, FCM, Crashlytics, App Check):</strong> OAuth sign-in, push notifications, PII-redacted crash diagnostics, and abuse prevention.</li>
+          <li><strong>Resend:</strong> Transactional one-time household invite emails initiated by users.</li>
+          <li><strong>OpenFoodFacts:</strong> Public barcode/product lookup queries.</li>
+          <li><strong>ipwho.is, sunrise-sunset.org &amp; Currency API (Frankfurter/ExchangeRate):</strong> Sunrise/sunset times and currency rates (no personal account data sent).</li>
+        </ul>
       </article>
 
       <article class="card">
-        <h2>4. Infrastructure &amp; Third-Party Services</h2>
-        <p>We never sell personal data or run ad-tracking SDKs. We rely on Supabase (auth &amp; RLS-protected database), Firebase Cloud Messaging (push notifications), OpenFoodFacts (public barcode lookups), and ipwho.is / sunrise-sunset.org (local sunrise/sunset calculation).</p>
+        <h2>4. Data Retention</h2>
+        <ul>
+          <li><strong>Account &amp; Inventory Data:</strong> Retained while your account is active and permanently deleted upon account deletion.</li>
+          <li><strong>Invite Codes &amp; Rate-Limit Records:</strong> Purged within 24 hours of expiry (7 days for redeemed codes).</li>
+          <li><strong>Bug Reports:</strong> Retained up to 12 months and deleted immediately if you delete your account.</li>
+          <li><strong>Shared Household History:</strong> When you delete your account while leaving a multi-member home, your name in shared activity logs is anonymized to <em>"Deleted User"</em>.</li>
+        </ul>
       </article>
 
       <article class="card">
-        <h2>5. Security, Children's Privacy &amp; Account Deletion</h2>
-        <p>All traffic is encrypted over HTTPS/TLS and isolated via database Row Level Security (RLS). Stocco is not directed to children under 13. You may permanently delete your account and associated data anytime via <strong>Account &gt; Delete Account</strong> inside the app or by emailing <a href="mailto:support@stoccoapp.com">support@stoccoapp.com</a>.</p>
+        <h2>5. Security, Breach Notification, Data Portability &amp; Deletion</h2>
+        <p>All traffic uses HTTPS/TLS, storage uses AES-256 encryption at rest, and every database table enforces Row Level Security (RLS). In the event of a personal data breach, we follow a 72-hour notification procedure under GDPR Art. 33–34 and KVKK.</p>
+        <p>You can export all your personal data anytime via <strong>Account &gt; Export My Data (JSON)</strong> (GDPR Art. 20) or permanently delete your account via <strong>Account &gt; Delete Account</strong>. See our <a href="delete-account.html">Account &amp; Data Deletion Guide</a>.</p>
+      </article>
+
+      <article class="card">
+        <h2>6. Your Rights &amp; Children's Privacy</h2>
+        <p>Under GDPR (Art. 15–22) and KVKK (Art. 11), you have the right to access, rectify, erase, restrict, object, and port your data. Stocco is not directed to children under 13 (or 16 where applicable in the EU). Contact: <a href="mailto:support@stoccoapp.com">support@stoccoapp.com</a>.</p>
       </article>
     </div>
 
     <footer>
-      © 2026 Stocco • <a href="index.html">Yasal Merkez</a> • <a href="disclaimer.html">Sorumluluk Reddi</a> • <a href="terms.html">Kullanım Koşulları</a>
+      © 2026 Stocco • <a href="index.html">Yasal Merkez</a> • <a href="disclaimer.html">Sorumluluk Reddi</a> • <a href="terms.html">Kullanım Koşulları</a> • <a href="delete-account.html">Hesap Silme</a>
     </footer>
   </div>
 
