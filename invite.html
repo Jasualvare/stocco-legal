@@ -49,10 +49,11 @@
     }
     .code-label { font-size: 11px; color: #6b7280; margin-bottom: 4px; }
     .code-value {
-      font-size: 26px;
+      font-size: 20px;
       font-weight: 800;
-      letter-spacing: 3px;
+      letter-spacing: 2px;
       color: #059669;
+      word-break: break-word;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
     }
     .btn-primary {
@@ -110,7 +111,13 @@
   <script>
     (function () {
       var params = new URLSearchParams(window.location.search);
-      var raw = (params.get('code') || '').toUpperCase().replace(/[^A-Z0-9-]/g, '');
+      var cleaned = (params.get('code') || '').toUpperCase().replace(/[^A-Z0-9!@$*+~]/g, '').slice(0, 20);
+      var raw = '';
+      if (cleaned.length === 16) {
+        raw = cleaned.slice(0, 4) + '-' + cleaned.slice(4, 8) + '-' + cleaned.slice(8, 12) + '-' + cleaned.slice(12, 16);
+      } else if (cleaned.length === 8 && /^[A-Z0-9]{8}$/.test(cleaned)) {
+        raw = cleaned.slice(0, 4) + '-' + cleaned.slice(4, 8);
+      }
       var openBtn = document.getElementById('openAppBtn');
       var copyBtn = document.getElementById('copyBtn');
       var codeSection = document.getElementById('codeSection');
