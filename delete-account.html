@@ -53,7 +53,7 @@
       <article class="card">
         <h2>2. Hangi Veriler Silinir, Hangileri Anonimleştirilir?</h2>
         <ul>
-          <li><strong>Kalıcı Olarak Silinenler (Anında):</strong> Kimlik doğrulama kaydınız, profil bilgileriniz (ad, e-posta, kullanıcı adı, telefon), yüklediğiniz profil fotoğrafları (Storage), tek başınıza sahip olduğunuz evler ve içlerindeki tüm ürün/liste/fiyat kayıtları, ortak evlerde <strong>adınıza etiketli kişisel ilaç kayıtları</strong>, cihazınızda donanım şifreli saklanan <strong>tüm ilaç doz hatırlatıcıları</strong>, davetleriniz ve hata bildirimleriniz.</li>
+          <li><strong>Kalıcı Olarak Silinenler (Anında):</strong> Kimlik doğrulama kaydınız, profil bilgileriniz (ad, e-posta, kullanıcı adı, telefon), yüklediğiniz profil fotoğrafları (Storage), tek başınıza sahip olduğunuz evler ve içlerindeki tüm ürün/liste/fiyat kayıtları, ortak evlerde <strong>adınıza etiketli kişisel ilaç kayıtları</strong>, cihazınızda donanım şifreli saklanan <strong>tüm ilaç doz hatırlatıcıları ile Kişisel Sağlık Asistanı verileriniz</strong> (profil, alerjenler, kalori günlüğü), davetleriniz ve hata bildirimleriniz. <em>Not: Daha önce Apple Sağlık veya Google Health Connect'e aktarmış olduğunuz öğün kayıtlarını silmek isterseniz bu kayıtları doğrudan telefonunuzun Sağlık / Health Connect uygulamasından yönetebilirsiniz.</em></li>
           <li><strong>Ortak Evlerde Korunanlar ve Anonimleştirilenler:</strong> Başka üyelerin yaşamaya devam ettiği ortak bir evin sahibiyseniz, ev sahipliği kıdemli diğer üyeye devredilir; ortak evdeki ilaç dışındaki genel ev ürünleri diğer üyelerde görünmeye devam eder ve geçmiş tüketim hareketlerinde adınız <em>"Silinmiş Kullanıcı"</em> olarak anonimleştirilir.</li>
         </ul>
       </article>
@@ -78,7 +78,7 @@
       <article class="card">
         <h2>2. What Is Deleted vs. Anonymized?</h2>
         <ul>
-          <li><strong>Permanently Deleted Immediately:</strong> Authentication credentials, user profile (name, email, username, phone), uploaded avatar photos in cloud storage, solo-owned homes and all their products/lists/price history, <strong>personal medicines tagged to you</strong> across shared homes, all <strong>hardware-encrypted on-device dose reminders</strong>, invitations, and bug reports.</li>
+          <li><strong>Permanently Deleted Immediately:</strong> Authentication credentials, user profile (name, email, username, phone), uploaded avatar photos in cloud storage, solo-owned homes and all their products/lists/price history, <strong>personal medicines tagged to you</strong> across shared homes, all <strong>hardware-encrypted on-device medicine dose reminders and Personal Health Assistant data</strong> (body metrics, allergens, calorie diary), invitations, and bug reports. <em>Note: Any meal calories you previously opted to export to Apple Health or Google Health Connect can be managed or deleted directly inside your device's Health / Health Connect app.</em></li>
           <li><strong>Preserved &amp; Anonymized in Shared Homes:</strong> If you own a multi-member home, ownership transfers automatically to the next eligible member; shared non-medicine pantry products remain visible to remaining household members, and your name in shared activity logs is anonymized to <em>"Deleted User"</em>.</li>
         </ul>
       </article>
@@ -106,7 +106,8 @@
     (function init() {
       const params = new URLSearchParams(window.location.search);
       const saved = params.get('lang') || (function () { try { return localStorage.getItem('stocco_legal_lang'); } catch (_) { return null; } })();
-      if (saved === 'en') setLang('en');
+      const browserLang = (navigator.language || '').toLowerCase();
+      if (saved === 'en' || (!saved && browserLang && !browserLang.startsWith('tr'))) setLang('en');
     })();
   </script>
 </body>

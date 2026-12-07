@@ -30,12 +30,12 @@
       <div data-lang="tr">
         <h1>Gıda / İlaç Sorumluluk Reddi</h1>
         <p>Son kullanma tarihi takibi, tarayıcı doğruluğu ve tüketim güvenliği hakkında yasal bilgilendirme.</p>
-        <span class="meta">Son Güncelleme: 6 Aralık 2026</span>
+        <span class="meta">Son Güncelleme: 7 Aralık 2026</span>
       </div>
       <div data-lang="en">
         <h1>Food &amp; Medicine Disclaimer</h1>
         <p>Important safety notice regarding expiration tracking, OCR accuracy, and consumption responsibility.</p>
-        <span class="meta">Last Updated: December 6, 2026</span>
+        <span class="meta">Last Updated: December 7, 2026</span>
       </div>
     </section>
 
@@ -62,8 +62,8 @@
       </article>
 
       <article class="card">
-        <h2>5. Yemek Önerileri ve Alerjen Uyarısı</h2>
-        <p>Uygulama içi ev yemeği önerileri genel malzeme eşleştirmesine dayanır; kişisel gıda alerjileri, intoleranslar veya tıbbi diyet gereksinimlerini dikkate almaz. Alerjen kontrolü tamamen kullanıcıya aittir.</p>
+        <h2>5. Kişisel Sağlık Asistanı, Kalori, Alerjen Radarı ve Diyet Filtreleri</h2>
+        <p>Kişisel Sağlık Asistanı kapsamındaki porsiyon başı kalori tahminleri, Mifflin-St Jeor günlük hedef hesaplaması, OpenFoodFacts Nutri-Score / NOVA rozetleri, kişisel alerjen uyarıları, diyet filtreleri ve isteğe bağlı Apple Sağlık / Google Health Connect senkronizasyonu <strong>yalnızca genel bilgilendirme ve kişisel takip amaçlıdır</strong>; tıbbi teşhis, tedavi veya diyetisyen tavsiyesi yerine geçmez. Üçüncü taraf ürün veri tabanları veya yemek tarifleri eksik/güncel olmayan içerik bilgisi barındırabilir; ciddi gıda alerjilerinde veya tıbbi diyetlerde ürün ambalajını ve içerik listesini mutlaka bizzat kontrol edin.</p>
       </article>
 
       <article class="card">
@@ -100,8 +100,8 @@
       </article>
 
       <article class="card">
-        <h2>5. Meal Suggestions &amp; Allergens</h2>
-        <p>In-app meal suggestions use general ingredient matching and do not screen for allergies, intolerances, or medical diets. Checking allergens is solely your responsibility.</p>
+        <h2>5. Personal Health Assistant, Calories, Allergen Radar &amp; Diet Filters</h2>
+        <p>Per-serving calorie estimates, Mifflin-St Jeor daily targets, OpenFoodFacts Nutri-Score / NOVA badges, personal allergen alerts, recipe diet filters, and optional Apple Health / Google Health Connect sync are provided <strong>strictly for general wellness and informational purposes</strong> and do not constitute medical diagnosis, treatment, or professional nutrition advice. Third-party databases and recipes may contain incomplete or outdated ingredient data; for severe food allergies or medical diets, always verify the physical product label yourself.</p>
       </article>
 
       <article class="card">
@@ -132,7 +132,8 @@
     (function init() {
       const params = new URLSearchParams(window.location.search);
       const saved = params.get('lang') || (function () { try { return localStorage.getItem('stocco_legal_lang'); } catch (_) { return null; } })();
-      if (saved === 'en') setLang('en');
+      const browserLang = (navigator.language || '').toLowerCase();
+      if (saved === 'en' || (!saved && browserLang && !browserLang.startsWith('tr'))) setLang('en');
     })();
   </script>
 </body>
