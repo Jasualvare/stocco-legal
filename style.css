@@ -154,6 +154,8 @@ body {
 .alert p {
   margin: 0;
   font-size: 14px;
+  text-align: justify;
+  hyphens: auto;
 }
 
 .card {
@@ -175,6 +177,8 @@ body {
 .card li {
   margin: 0 0 8px;
   font-size: 14.5px;
+  text-align: justify;
+  hyphens: auto;
 }
 
 .card ul {
