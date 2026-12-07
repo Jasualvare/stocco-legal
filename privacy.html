@@ -48,7 +48,7 @@
       <article class="card">
         <h2>2. İşlenen Kişisel Veriler ve İzinler</h2>
         <ul>
-          <li><strong>Kimlik ve Hesap Bilgileri:</strong> Ad-soyad, e-posta adresi, kullanıcı adı, telefon numarası, Google / Apple hesap kimliği, profil fotoğrafı (veya seçilen avatar emojisi) ve sözleşme onay tarihi/sürümü.</li>
+          <li><strong>Kimlik ve Hesap Bilgileri:</strong> Ad-soyad, e-posta adresi, kullanıcı adı, isteğe bağlı telefon numarası (yalnızca eski hesaplarda), Google / Apple hesap kimliği, profil fotoğrafı (veya seçilen avatar emojisi) ve sözleşme onay tarihi/sürümü.</li>
           <li><strong>Ev ve Envanter Verileri:</strong> Oluşturduğunuz ev adı, ev üyeleri ve davetler, ürün kayıtları, son kullanma tarihleri, fiyat geçmişi, alışveriş listeleri, aile yemek oylamaları, tüketim/tasarruf istatistikleri ve giriş günü serisi.</li>
           <li><strong>Ecza / Kişisel İlaç Sahibi Etiketi (KVKK m. 6 — Açık Rıza):</strong> Ecza kategorisine eklenen her ilaç ürünü yalnızca açık onayınızla evdeki ilgili üyenin adıyla etiketlenir ve ev üyelerine görünür. İlgili üye evden ayrıldığında, evden çıkarıldığında veya hesabını sildiğinde adına etiketli kişisel ilaç kayıtları ev stoğundan <strong>otomatik olarak kalıcı silinir</strong> (diğer kategorilerdeki ortak ev ürünleri ev halkında görünmeye devam eder).</li>
           <li><strong>İlaç Doz Hatırlatıcıları (Yalnızca Cihaz İçi Donanım Şifreli):</strong> Kür veya günlük ilaç doz hatırlatıcıları sunucularımıza gönderilmez ve diğer ev üyeleriyle paylaşılmaz; yalnızca hatırlatmayı kuran cihazda <strong>Android Keystore (AES-GCM) / iOS Keychain</strong> içinde kullanıcıya özel şifreli saklanır. Bildirimler yalnızca hatırlatmayı kuran telefonda çalar ve kilit ekranı gizliliği (ilaç adını gizleme) varsayılan olarak açıktır. Uygulamadan <strong>çıkış yapıldığında</strong> aktif ilaç alarmları duraklatılır (bildirim gönderilmez); aynı cihazdan tekrar giriş yapıldığında çıkış süresince kaçırılan dozlar otomatik düşülerek kalan ileri tarihli dozlar için hatırlatmalar devam eder. <strong>Hesap silindiğinde</strong> ise cihaza ait tüm şifreli doz kayıtları ve alarmlar kalıcı olarak silinir.</li>
@@ -68,7 +68,8 @@
           <li><strong>Supabase:</strong> Kimlik doğrulama, Satır Düzeyinde Güvenlik (RLS) korumalı PostgreSQL veritabanı ve avatar depolama.</li>
           <li><strong>Google / Apple / Firebase (Google Sign-In, Sign in with Apple, FCM, Crashlytics, App Check):</strong> Google ve Apple ile giriş, anlık bildirim iletimi, PII'dan arındırılmış çökme teşhisi ve sahte istemci koruması.</li>
           <li><strong>Resend:</strong> Yalnızca kullanıcı tarafından tetiklenen tek kullanımlık ev davet e-postalarının iletimi.</li>
-          <li><strong>OpenFoodFacts:</strong> Yalnızca taranan barkod/ürün adı ile açık ürün bilgisi, besin değerleri, Nutri-Score, NOVA ve alerjen sorgusu (kişisel hesap veya profil bilgisi gönderilmez).</li>
+          <li><strong>OpenFoodFacts / OpenProductsFacts / OpenBeautyFacts:</strong> Yalnızca taranan barkod/ürün adı ile açık ürün bilgisi, besin değerleri, Nutri-Score, NOVA ve alerjen sorgusu (kişisel hesap veya profil bilgisi gönderilmez).</li>
+          <li><strong>Google Fonts:</strong> Uygulama tipografi dosyalarının HTTPS üzerinden güvenli indirilmesi (kişisel hesap bilgisi iletilmez).</li>
           <li><strong>ipwho.is, sunrise-sunset.org ve Döviz Kuru API (Frankfurter/ExchangeRate):</strong> Gündoğumu/günbatımı ve güncel kur dönüşümü (kişisel hesap bilgisi iletilmez).</li>
           <li><strong>RevenueCat (Ücretli Abonelik Etkinleştirildiğinde):</strong> Google Play / App Store abonelik geçerliliğini sunucu tarafında doğrulama (kart bilgileri alınmaz veya saklanmaz).</li>
         </ul>
@@ -106,7 +107,7 @@
       <article class="card">
         <h2>2. Data We Collect &amp; Device Permissions</h2>
         <ul>
-          <li><strong>Account Information:</strong> Name, email address, username, phone number, Google / Apple sign-in identifier, profile photo or avatar emoji, and terms acceptance timestamp/version.</li>
+          <li><strong>Account Information:</strong> Name, email address, username, optional phone number (legacy accounts only), Google / Apple sign-in identifier, profile photo or avatar emoji, and terms acceptance timestamp/version.</li>
           <li><strong>Household &amp; Inventory Records:</strong> Home names, members and invitations, products, expiry dates, price history, shopping lists, meal votes, consumption/savings analytics, and login streak.</li>
           <li><strong>Personal Medicine Owner Tag (GDPR Art. 9 / KVKK Art. 6 — Explicit Consent):</strong> Medicines added to the Pharmacy category are tagged to a specific household member with your explicit consent and displayed to household members. When that member leaves the home, is removed, or deletes their account, personal medicines tagged to them are <strong>automatically and permanently deleted</strong> from the household inventory (while shared non-medicine items remain available to other members).</li>
           <li><strong>Medicine Dose Reminders (Hardware-Encrypted On-Device Only):</strong> Course and daily dose schedules are never uploaded to our servers and are never sent to other household members. They are stored locally per user in hardware-backed encrypted storage (<strong>Android Keystore AES-GCM / iOS Keychain</strong>), trigger local alarms solely on the device where they were set, and hide the medicine name on the lock screen by default. Upon <strong>sign-out</strong>, active alarms are paused (no notifications fire while signed out) while the encrypted schedule remains on the device; signing back in automatically drops doses missed during sign-out and resumes remaining future doses. Upon <strong>account deletion</strong>, all encrypted on-device dose schedules and alarms are permanently erased.</li>
@@ -125,7 +126,8 @@
           <li><strong>Supabase:</strong> Authentication, RLS-protected PostgreSQL database, and avatar storage.</li>
           <li><strong>Google / Apple / Firebase (Google Sign-In, Sign in with Apple, FCM, Crashlytics, App Check):</strong> OAuth sign-in, push notifications, PII-redacted crash diagnostics, and abuse prevention.</li>
           <li><strong>Resend:</strong> Transactional one-time household invite emails initiated by users.</li>
-          <li><strong>OpenFoodFacts:</strong> Public barcode/product metadata, nutrition facts, Nutri-Score, NOVA, and allergen lookup queries (no personal account or profile data sent).</li>
+          <li><strong>OpenFoodFacts / OpenProductsFacts / OpenBeautyFacts:</strong> Public barcode/product metadata, nutrition facts, Nutri-Score, NOVA, and allergen lookup queries (no personal account or profile data sent).</li>
+          <li><strong>Google Fonts:</strong> HTTPS delivery of app typography files (no personal account data sent).</li>
           <li><strong>ipwho.is, sunrise-sunset.org &amp; Currency API (Frankfurter/ExchangeRate):</strong> Sunrise/sunset times and currency rates (no personal account data sent).</li>
           <li><strong>RevenueCat (When Paid Subscriptions Are Active):</strong> Server-side validation of Google Play / App Store subscription status (no payment card data collected or stored).</li>
         </ul>

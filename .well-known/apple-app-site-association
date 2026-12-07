@@ -1,0 +1,25 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "APPLE_TEAM_ID_PLACEHOLDER.com.stoccohome.app"
+        ],
+        "components": [
+          {
+            "/": "/invite.html*",
+            "comment": "Household invitation universal links"
+          },
+          {
+            "/": "/invite*",
+            "comment": "Short household invitation universal links"
+          },
+          {
+            "/": "/auth/*",
+            "comment": "Authentication callback and password reset universal links"
+          }
+        ]
+      }
+    ]
+  }
+}
